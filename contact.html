@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2449c8">
+  <meta name="description" content="Get in touch with Genghis F. about ideas, projects, and the things worth sharing." />
+  <title>Contact · Genghis F.</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17294b;
+      --blue: #2449c8;
+      --blue-deep: #193690;
+      --paper: #f7f8fc;
+      --white: #fff;
+      --yellow: #ffd65a;
+      --sky: #e6edff;
+      --line: #d8deeb;
+      --body-font: Arial, Helvetica, sans-serif;
+      --display-font: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--body-font); }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+    .wrap { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
+    .skip-link { position: absolute; z-index: 5; left: 1rem; top: -5rem; padding: .65rem 1rem; border-radius: 4px; background: var(--white); }
+    .skip-link:focus { top: 1rem; }
+    .topbar { height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+    .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; font-weight: 800; letter-spacing: -.03em; }
+    .brand-mark { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50% 50% 50% 8px; background: var(--yellow); transform: rotate(-8deg); }
+    .brand-mark svg { width: 17px; height: 17px; transform: rotate(8deg); }
+    .topnav { display: flex; align-items: center; gap: 1.8rem; font-size: .91rem; font-weight: 700; }
+    .topnav a { text-decoration: none; }
+    .topnav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    main { padding: 44px 0 100px; }
+    .hero { position: relative; overflow: hidden; padding: clamp(38px, 7vw, 82px); border-radius: 12px 12px 100px 12px; background: var(--blue); color: var(--white); isolation: isolate; }
+    .hero::after { content: ""; position: absolute; z-index: -1; width: 430px; height: 430px; right: -165px; top: -195px; border: 1px solid rgb(255 255 255 / 22%); border-radius: 50%; box-shadow: 0 0 0 34px rgb(255 255 255 / 5%), 0 0 0 68px rgb(255 255 255 / 4%); }
+    .hero-copy { max-width: 700px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: .6rem; margin: 0 0 20px; font-size: .85rem; font-weight: 700; }
+    .eyebrow::before { content: ""; width: 25px; height: 3px; background: var(--yellow); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: var(--display-font); }
+    h1 { max-width: 680px; margin-bottom: 19px; font-size: clamp(3.2rem, 7.5vw, 6rem); line-height: .98; letter-spacing: -.065em; }
+    .hero-copy > p:not(.eyebrow) { max-width: 590px; margin-bottom: 0; color: #e4eaff; font-size: 1.12rem; }
+    .sample-note { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 9px 13px; border-radius: 3px; background: var(--yellow); color: var(--ink); font-size: .8rem; font-weight: 800; }
+    .sample-note svg { width: 17px; height: 17px; }
+    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(42px, 8vw, 110px); padding-top: 76px; }
+    .section-title { margin: 0 0 14px; font-size: clamp(1.9rem, 3.7vw, 2.8rem); line-height: 1.06; letter-spacing: -.05em; }
+    .about-copy { color: #53627b; }
+    .about-copy p { margin-bottom: 16px; }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .interests { display: flex; flex-wrap: wrap; gap: 9px; margin: 23px 0 0; padding: 0; list-style: none; }
+    .interests li { padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--blue-deep); font-size: .84rem; font-weight: 700; }
+    .contact-panel { align-self: start; padding: clamp(25px, 4vw, 38px); border-radius: 4px 34px 4px 4px; background: var(--yellow); }
+    .contact-panel h2 { margin: 0 0 7px; font-size: 1.75rem; line-height: 1.15; letter-spacing: -.04em; }
+    .contact-panel > p { margin: 0 0 22px; font-size: .94rem; }
+    .contact-list { margin: 0; padding: 0; list-style: none; }
+    .contact-list li { display: grid; grid-template-columns: 42px 1fr; align-items: center; gap: 14px; padding: 15px 0; border-top: 1px solid rgb(23 41 75 / 20%); }
+    .contact-icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--white); color: var(--blue); }
+    .contact-icon svg { width: 20px; height: 20px; }
+    .contact-label { display: block; margin-bottom: 2px; font-size: .76rem; font-weight: 800; }
+    .contact-value { overflow-wrap: anywhere; font-weight: 700; }
+    .contact-value a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .note { display: flex; gap: 12px; align-items: flex-start; margin-top: 22px; padding: 16px 18px; border-left: 4px solid var(--blue); background: var(--white); color: #53627b; font-size: .86rem; }
+    .note strong { color: var(--ink); }
+    footer { padding: 22px 0; background: var(--ink); color: #c3cbe0; font-size: .84rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid rgb(255 255 255 / 17%); padding-top: 20px; }
+    footer p { margin: 0; }
+    footer a { color: var(--white); }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, 600px); }
+      .topbar { height: 70px; }
+      .topnav { gap: .9rem; font-size: .82rem; }
+      .topnav a:first-child { display: none; }
+      main { padding-top: 24px; }
+      .hero { padding: 42px 28px 36px; border-bottom-right-radius: 65px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 36px; padding-top: 52px; }
+      footer .wrap { flex-direction: column; }
+    }
+    @media (max-width: 390px) {
+      body { font-size: 16px; }
+      .brand { font-size: .9rem; }
+      .topnav { gap: .7rem; font-size: .77rem; }
+      .hero { padding-inline: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap topbar">
+    <a class="brand" href="index.html" aria-label="The case for school uniforms, home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m6 17 5-10 2.5 5L16 8l3 9" stroke="#17294b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>The case for uniforms</span>
+    </a>
+    <nav class="topnav" aria-label="Page navigation">
+      <a href="index.html#reasons">The reasons</a>
+      <a href="index.html#fair-for-everyone">Make it fair</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A little more about me</p>
+        <h1 id="hero-title">Good ideas start with a hello.</h1>
+        <p>I’m Genghis F. — a curious creative who enjoys thoughtful conversations, useful projects, and finding a fresh angle on everyday things. If something here sparked an idea, I’d be glad to hear from you.</p>
+        <span class="sample-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 2.8 20h18.4L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5m0 3h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Sample profile · invented details</span>
+      </div>
+    </section>
+    <div class="contact-grid">
+      <section class="about-copy" aria-labelledby="about-title">
+        <h2 class="section-title" id="about-title">Curious by nature, hands-on by choice.</h2>
+        <p>This sample bio imagines Genghis as a writer, hobby photographer, and enthusiastic note-taker. He likes turning a rough thought into something clear, useful, and a little more human.</p>
+        <p>Outside of projects, you might find him browsing a used bookshop, taking the long way home with a camera, or trying a new recipe and making a generous number of edits along the way.</p>
+        <p>He believes good work comes from asking better questions, staying open to feedback, and making room for people with different points of view.</p>
+        <ul class="interests" aria-label="Sample interests">
+          <li>Writing</li><li>Photography</li><li>Design</li><li>Good conversations</li><li>Learning by making</li>
+        </ul>
+      </section>
+      <aside>
+        <section class="contact-panel" aria-labelledby="contact-title">
+          <h2 id="contact-title">Get in touch</h2>
+          <p>For a question, collaboration, or just to say hello.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+              <div><span class="contact-label">Email</span><span class="contact-value"><a href="mailto:g3ngh1s.f@gmail.com">g3ngh1s.f@gmail.com</a></span></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3h3l2 5-2 1.5a15 15 0 0 0 4.5 4.5L16 12l5 2v3c0 1.1-.9 2-2 2C10.7 19 5 13.3 5 5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+              <div><span class="contact-label">Phone · fictional sample</span><span class="contact-value"><a href="tel:+12025550147">+1 (202) 555-0147</a></span></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg></span>
+              <div><span class="contact-label">Based in · sample location</span><span class="contact-value">Portland, Oregon</span></div>
+            </li>
+          </ul>
+        </section>
+        <p class="note"><span><strong>Before publishing:</strong> The bio, interests, and location above are fictional examples. Replace them with details you’re comfortable sharing. The phone number is reserved for fictional use.</span></p>
+      </aside>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap"><p>Why school uniforms make sense</p><p>Start together. Learn your own way. · <a href="index.html">Back to the article</a></p></div>
+  </footer>
+</body>
+</html>
