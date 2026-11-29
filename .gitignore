@@ -1,5 +1,0 @@
-# npm / npx cache
-%APPDATA%/npm-cache/
-npm-cache/
-_npx/
-_cacache/
