@@ -3,188 +3,233 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172033">
-  <meta name="description" content="A fan-made field guide to the release of Grand Theft Auto VI, set in Leonida and Vice City." />
-  <title>Leonida Field Notes · GTA VI</title>
+  <meta name="theme-color" content="#2449c8">
+  <meta name="description" content="Three everyday reasons school uniforms can make the school day easier." />
+  <title>Why School Uniforms Make Sense</title>
   <style>
     :root {
       color-scheme: light;
-      --night: #172033;
-      --night-soft: #26334a;
-      --coral: #ee7769;
-      --pink: #f5b6a9;
-      --aqua: #67d5c4;
-      --sun: #f5d47b;
-      --paper: #f4f0e8;
-      --white: #fffdf7;
-      --muted: #657080;
-      --line: #d9d4c9;
-      --body-font: "Trebuchet MS", Arial, sans-serif;
+      --ink: #17294b;
+      --blue: #2449c8;
+      --blue-deep: #193690;
+      --paper: #f7f8fc;
+      --white: #ffffff;
+      --yellow: #ffd65a;
+      --sky: #e6edff;
+      --line: #d8deeb;
+      --body-font: Arial, Helvetica, sans-serif;
       --display-font: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
     }
+
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--paper); color: var(--night); font: 16px/1.65 var(--body-font); }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.6 var(--body-font);
+    }
     a { color: inherit; }
-    a:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
-    .wrap { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
-    .skip-link { position: absolute; z-index: 10; left: 1rem; top: -5rem; padding: .65rem 1rem; background: var(--white); color: var(--night); }
+    a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+    .skip-link {
+      position: absolute; z-index: 5; left: 1rem; top: -5rem;
+      padding: .65rem 1rem; border-radius: 4px; background: var(--white); color: var(--ink);
+    }
     .skip-link:focus { top: 1rem; }
-    .topbar { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-    .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--night); text-decoration: none; font-size: .9rem; font-weight: 900; letter-spacing: .02em; }
-    .brand-mark { width: 35px; height: 35px; display: grid; place-items: center; border-radius: 50% 50% 50% 8px; background: var(--coral); color: var(--night); transform: rotate(-8deg); }
-    .brand-mark svg { width: 19px; height: 19px; transform: rotate(8deg); }
-    .topnav { display: flex; align-items: center; gap: clamp(15px, 2.3vw, 30px); font-size: .86rem; font-weight: 800; }
+    .wrap { width: min(1140px, calc(100% - 48px)); margin-inline: auto; }
+
+    .topbar { height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+    .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--ink); text-decoration: none; font-weight: 800; letter-spacing: -.03em; }
+    .brand-mark { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50% 50% 50% 8px; background: var(--yellow); transform: rotate(-8deg); }
+    .brand-mark svg { width: 17px; height: 17px; transform: rotate(8deg); }
+    .topnav { display: flex; align-items: center; gap: 1.8rem; font-size: .91rem; font-weight: 700; }
     .topnav a { text-decoration: none; }
-    .topnav a:hover { text-decoration: underline; text-underline-offset: 5px; }
-    .topnav .nav-contact { padding: 9px 15px; border-radius: 2px 14px 2px 2px; background: var(--night); color: var(--white); }
-    .hero { min-height: 570px; position: relative; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 16px; padding: clamp(36px, 6vw, 76px); border-radius: 4px 4px 110px 4px; background: var(--night); color: var(--white); isolation: isolate; }
-    .hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(112deg, rgb(23 32 51 / 96%) 0%, rgb(23 32 51 / 90%) 45%, rgb(23 32 51 / 12%) 100%); }
-    .hero::after { content: ""; position: absolute; z-index: -1; inset: 0; opacity: .2; background-image: radial-gradient(#fff 0.65px, transparent .65px); background-size: 6px 6px; mask-image: linear-gradient(90deg, transparent, black); }
-    .hero-copy { position: relative; z-index: 1; max-width: 620px; }
-    .release-label { display: inline-flex; align-items: center; gap: 9px; margin: 0 0 24px; padding: 7px 11px; border: 1px solid rgb(103 213 196 / 65%); color: var(--aqua); font-size: .75rem; font-weight: 900; letter-spacing: .07em; text-transform: uppercase; }
-    .release-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--aqua); box-shadow: 0 0 0 4px rgb(103 213 196 / 15%); }
+    .topnav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .hero {
+      position: relative; overflow: hidden; min-height: 530px; display: grid;
+      grid-template-columns: 1.06fr .94fr; align-items: center; gap: 2rem;
+      padding: clamp(42px, 7vw, 88px); border-radius: 12px 12px 100px 12px;
+      background: var(--blue); color: var(--white); isolation: isolate;
+    }
+    .hero::before {
+      content: ""; position: absolute; z-index: -1; width: 540px; height: 540px;
+      top: -300px; left: -265px; border: 1px solid rgb(255 255 255 / 18%); border-radius: 50%;
+      box-shadow: 0 0 0 34px rgb(255 255 255 / 5%), 0 0 0 69px rgb(255 255 255 / 4%);
+    }
+    .hero-copy { max-width: 620px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: .6rem; margin: 0 0 22px; font-size: .85rem; font-weight: 700; }
+    .eyebrow::before { content: ""; width: 25px; height: 3px; background: var(--yellow); }
     h1, h2, h3, p { margin-top: 0; }
     h1, h2, h3 { font-family: var(--display-font); }
-    h1 { max-width: 620px; margin-bottom: 20px; font-size: clamp(3.4rem, 7vw, 6.5rem); line-height: .9; letter-spacing: -.07em; }
-    .hero-copy > p:not(.release-label) { max-width: 530px; color: #e4e6e7; font-size: clamp(1rem, 1.5vw, 1.15rem); }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-    .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 0 17px; border: 1px solid var(--coral); background: var(--coral); color: var(--night); font-size: .86rem; font-weight: 900; text-decoration: none; }
-    .button:hover { background: #f68f7f; }
-    .button.secondary { border-color: rgb(255 255 255 / 52%); background: transparent; color: var(--white); }
-    .button.secondary:hover { background: rgb(255 255 255 / 12%); }
-    .vice-scene { position: absolute; z-index: -1; inset: 0 0 0 38%; overflow: hidden; }
-    .vice-sun { position: absolute; width: min(42vw, 450px); aspect-ratio: 1; top: 7%; right: 5%; border-radius: 50%; background: linear-gradient(155deg, #f8d986 3%, #f39b83 55%, #ec6689); box-shadow: 0 0 90px rgb(238 119 105 / 32%); }
-    .sun-slice { position: absolute; z-index: 1; right: 5%; top: 7%; width: min(42vw, 450px); aspect-ratio: 1; border-radius: 50%; background: repeating-linear-gradient(to bottom, transparent 0 20px, var(--night) 20px 26px); mask: linear-gradient(to bottom, transparent 0 65%, black 65% 100%); }
-    .sea { position: absolute; right: 0; bottom: 0; width: 85%; height: 38%; background: linear-gradient(180deg, #31536a, #1e3447); clip-path: polygon(0 15%, 25% 4%, 53% 12%, 100% 0, 100% 100%, 0 100%); }
-    .sea-lines { position: absolute; right: 0; bottom: 5%; width: 80%; height: 26%; opacity: .58; background: repeating-linear-gradient(0deg, transparent 0 12px, rgb(103 213 196 / 60%) 12px 14px); clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%); }
-    .coast { position: absolute; right: -3%; bottom: 27%; width: 88%; height: 27%; background: #243248; clip-path: polygon(0 100%, 0 70%, 10% 68%, 14% 58%, 20% 63%, 24% 34%, 29% 39%, 32% 18%, 37% 40%, 44% 32%, 48% 56%, 54% 48%, 58% 65%, 64% 54%, 70% 76%, 78% 63%, 84% 83%, 100% 72%, 100% 100%); }
-    .palm { position: absolute; z-index: 2; bottom: 19%; width: 5px; height: 52%; background: #142137; border-radius: 50%; transform: rotate(8deg); }
-    .palm::before { content: ""; position: absolute; width: 125px; height: 100px; left: -60px; top: -23px; background: #142137; clip-path: polygon(48% 45%, 2% 0, 39% 35%, 24% 2%, 49% 37%, 53% 0, 58% 36%, 88% 9%, 66% 43%, 100% 35%, 65% 51%, 84% 77%, 57% 57%, 53% 100%, 47% 58%, 16% 83%, 39% 53%); }
-    .palm.one { right: 14%; height: 57%; transform: rotate(8deg); }
-    .palm.two { right: 31%; bottom: 16%; height: 34%; transform: rotate(-9deg) scale(.72); }
-    .scene-stamp { position: absolute; right: 7%; bottom: 7%; color: var(--white); font-family: var(--display-font); font-size: clamp(.72rem, 1.2vw, 1rem); line-height: 1; letter-spacing: .17em; text-align: right; text-shadow: 0 2px 5px var(--night); }
-    .release-strip { display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; margin-top: 18px; background: var(--sun); }
-    .strip-item { min-height: 100px; display: flex; align-items: center; gap: 14px; padding: 20px clamp(17px, 4vw, 44px); border-right: 1px solid rgb(23 32 51 / 20%); }
-    .strip-item:last-child { border: 0; }
-    .strip-symbol { flex: 0 0 auto; width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid var(--night); border-radius: 50%; color: var(--night); }
-    .strip-symbol svg { width: 17px; height: 17px; }
-    .strip-copy strong { display: block; font-family: var(--display-font); font-size: .99rem; line-height: 1.25; }
-    .strip-copy span { display: block; margin-top: 3px; color: #4c5260; font-size: .77rem; }
-    .content { padding: 100px 0 96px; }
-    .section-heading { max-width: 680px; margin-bottom: 36px; }
-    .section-heading p { max-width: 550px; margin-bottom: 0; color: var(--muted); }
-    h2 { margin-bottom: 14px; font-size: clamp(2.2rem, 4.5vw, 4.1rem); line-height: .98; letter-spacing: -.06em; }
-    .story-layout { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; align-items: stretch; }
-    .story-card { position: relative; overflow: hidden; min-height: 360px; display: flex; flex-direction: column; justify-content: flex-end; padding: clamp(26px, 5vw, 48px); background: var(--aqua); }
-    .story-card::after { content: "VI"; position: absolute; top: -73px; right: -6px; color: rgb(23 32 51 / 9%); font-family: var(--display-font); font-size: clamp(14rem, 30vw, 27rem); font-weight: 900; line-height: 1; letter-spacing: -.13em; }
-    .story-card h3 { position: relative; z-index: 1; max-width: 540px; margin-bottom: 15px; font-size: clamp(2rem, 4vw, 3.6rem); line-height: .99; letter-spacing: -.06em; }
-    .story-card p { position: relative; z-index: 1; max-width: 540px; margin: 0; color: #233c47; }
-    .story-aside { display: flex; flex-direction: column; justify-content: space-between; padding: clamp(26px, 4vw, 40px); background: var(--white); border: 1px solid var(--line); }
-    .story-aside h3 { margin: 0 0 14px; font-size: 1.5rem; letter-spacing: -.04em; }
-    .story-aside p { margin-bottom: 0; color: var(--muted); }
-    .character-note { margin-top: 35px; padding-top: 18px; border-top: 1px solid var(--line); font-weight: 800; }
-    .character-note span { color: var(--coral); }
-    .launch-section { padding: 68px 0; background: var(--night); color: var(--white); }
-    .launch-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 70px; align-items: start; }
-    .launch-section h2 { max-width: 410px; }
-    .launch-section .section-lede { max-width: 410px; color: #c3cad1; }
-    .launch-facts { margin: 0; padding: 0; list-style: none; border-top: 1px solid rgb(255 255 255 / 24%); }
-    .launch-facts > div { display: grid; grid-template-columns: 145px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid rgb(255 255 255 / 24%); }
-    .launch-facts dt { color: var(--aqua); font-size: .83rem; font-weight: 900; }
-    .launch-facts dd { margin: 0; }
-    .launch-facts dd strong { display: block; font-size: 1.02rem; }
-    .launch-facts dd span { color: #c3cad1; font-size: .84rem; }
-    .official-link { display: inline-flex; align-items: center; gap: 9px; margin-top: 27px; color: var(--sun); font-weight: 900; text-underline-offset: 4px; }
-    .fineprint { padding: 23px 0 30px; color: var(--muted); font-size: .77rem; }
-    .fineprint p { max-width: 850px; margin: 0; }
-    footer { padding: 21px 0; background: #101827; color: #c3cad1; font-size: .8rem; }
-    footer .wrap { display: flex; justify-content: space-between; gap: 20px; }
+    h1 { max-width: 660px; margin-bottom: 22px; font-size: clamp(3rem, 6.5vw, 5.5rem); line-height: .99; letter-spacing: -.065em; }
+    .hero-copy > p:not(.eyebrow) { max-width: 500px; margin-bottom: 30px; color: #e4eaff; font-size: 1.13rem; }
+    .hero-link { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border-radius: 4px; background: var(--yellow); color: var(--ink); font-weight: 800; text-decoration: none; }
+    .hero-link:hover { background: #ffe28a; }
+    .hero-art { position: relative; display: grid; min-height: 340px; place-items: center; }
+    .art-sun { position: absolute; width: min(33vw, 350px); aspect-ratio: 1; border-radius: 50%; background: var(--yellow); }
+    .uniform-svg { position: relative; width: min(100%, 380px); filter: drop-shadow(0 20px 16px rgb(19 34 83 / 18%)); }
+    .art-note { position: absolute; right: 0; bottom: 5%; padding: 10px 16px; background: var(--white); color: var(--blue-deep); font-size: .83rem; font-weight: 800; transform: rotate(3deg); box-shadow: 4px 5px 0 rgb(23 41 75 / 16%); }
+
+    .intro { padding: 112px 0 55px; text-align: center; }
+    .intro h2 { max-width: 700px; margin: 0 auto 16px; font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.08; letter-spacing: -.05em; }
+    .intro p { max-width: 580px; margin: 0 auto; color: #53627b; }
+
+    .reasons { display: grid; grid-template-columns: .78fr 1.22fr; align-items: start; gap: clamp(36px, 7vw, 105px); padding: 38px 0 102px; }
+    .reason-aside { position: sticky; top: 32px; padding: 30px; border-radius: 4px 34px 4px 4px; background: var(--yellow); }
+    .reason-aside svg { display: block; width: 42px; height: 42px; margin-bottom: 36px; }
+    .reason-aside h3 { max-width: 280px; margin-bottom: 12px; font-size: 1.65rem; line-height: 1.14; letter-spacing: -.04em; }
+    .reason-aside p { margin-bottom: 0; font-size: .97rem; }
+    .reason-list { list-style: none; padding: 0; margin: 0; }
+    .reason-list li { display: grid; grid-template-columns: 62px 1fr; gap: 20px; padding: 27px 0 30px; border-top: 1px solid var(--line); }
+    .reason-list li:last-child { border-bottom: 1px solid var(--line); }
+    .reason-icon { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; background: var(--sky); color: var(--blue); }
+    .reason-icon svg { width: 27px; height: 27px; }
+    .reason-list h3 { margin: 0 0 7px; font-size: 1.38rem; line-height: 1.2; letter-spacing: -.035em; }
+    .reason-list p { max-width: 540px; margin: 0; color: #53627b; font-size: .98rem; }
+
+    .fairness { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; margin-bottom: 42px; padding: clamp(26px, 5vw, 48px); border-left: 6px solid var(--blue); background: var(--white); }
+    .fairness h2 { max-width: 620px; margin: 0 0 9px; font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.1; letter-spacing: -.045em; }
+    .fairness p { max-width: 640px; margin: 0; color: #53627b; }
+    .fairness-stamp { display: grid; width: 94px; aspect-ratio: 1; place-items: center; border: 2px solid var(--yellow); border-radius: 50%; color: var(--blue); font-size: .77rem; font-weight: 800; line-height: 1.1; text-align: center; transform: rotate(9deg); }
+
+    .closing { padding: 55px 0 58px; background: var(--ink); color: var(--white); }
+    .closing-inner { display: flex; align-items: center; justify-content: space-between; gap: 36px; }
+    .closing h2 { max-width: 680px; margin: 0; font-size: clamp(2rem, 4vw, 3.35rem); line-height: 1.05; letter-spacing: -.055em; }
+    .closing-mark { flex: 0 0 auto; width: 76px; height: 76px; display: grid; place-items: center; border-radius: 50%; background: var(--yellow); color: var(--ink); }
+    .closing-mark svg { width: 33px; height: 33px; }
+    footer { padding: 22px 0; background: var(--ink); color: #c3cbe0; font-size: .84rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid rgb(255 255 255 / 17%); padding-top: 20px; }
     footer p { margin: 0; }
-    footer a { color: var(--white); }
-    @media (max-width: 800px) {
-      .wrap { width: min(100% - 32px, 640px); }
-      .topbar { min-height: 72px; }
-      .topnav { gap: 14px; font-size: .79rem; }
+
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, 600px); }
+      .topbar { height: 70px; }
+      .topnav { gap: .9rem; font-size: .82rem; }
       .topnav a:first-child { display: none; }
-      .hero { min-height: 680px; grid-template-columns: 1fr; align-content: start; padding: 43px 28px; border-bottom-right-radius: 70px; }
-      .hero::before { background: linear-gradient(180deg, rgb(23 32 51 / 98%) 0%, rgb(23 32 51 / 91%) 47%, rgb(23 32 51 / 10%) 100%); }
-      .hero-copy { max-width: 600px; }
-      .vice-scene { inset: 25% 0 0 0; }
-      .vice-sun, .sun-slice { width: min(70vw, 400px); right: 8%; top: 12%; }
-      .release-strip { grid-template-columns: 1fr; }
-      .strip-item { min-height: 78px; border-right: 0; border-bottom: 1px solid rgb(23 32 51 / 20%); }
-      .story-layout, .launch-layout { grid-template-columns: 1fr; gap: 20px; }
-      .launch-layout { gap: 35px; }
-      .content { padding: 72px 0; }
-    }
-    @media (max-width: 430px) {
-      body { font-size: 15px; }
-      .brand { font-size: .77rem; }
-      .brand-mark { width: 30px; height: 30px; }
-      .topnav { gap: 10px; font-size: .73rem; }
-      .topnav .nav-contact { padding: 7px 10px; }
-      .hero { min-height: 650px; padding-inline: 22px; }
-      h1 { font-size: clamp(3.1rem, 16vw, 4.4rem); }
-      .hero-actions { align-items: stretch; flex-direction: column; max-width: 250px; }
-      .launch-facts > div { grid-template-columns: 100px 1fr; gap: 12px; }
+      .hero { min-height: 0; grid-template-columns: 1fr; gap: 18px; padding: 42px 28px 24px; border-bottom-right-radius: 65px; }
+      h1 { max-width: 520px; font-size: clamp(3.1rem, 12vw, 5rem); }
+      .hero-art { min-height: 245px; margin-top: -5px; }
+      .art-sun { width: 230px; }
+      .uniform-svg { width: 280px; }
+      .art-note { right: 2%; bottom: 2%; }
+      .intro { padding: 76px 0 38px; text-align: left; }
+      .intro h2, .intro p { margin-left: 0; }
+      .reasons { grid-template-columns: 1fr; gap: 32px; padding: 20px 0 70px; }
+      .reason-aside { position: static; display: grid; grid-template-columns: 44px 1fr; column-gap: 20px; padding: 22px; }
+      .reason-aside svg { grid-row: span 2; width: 38px; height: 38px; margin: 0; }
+      .reason-aside h3 { max-width: none; margin-bottom: 5px; font-size: 1.35rem; }
+      .reason-aside p { grid-column: 2; font-size: .9rem; }
+      .reason-list li { grid-template-columns: 48px 1fr; gap: 15px; padding: 22px 0; }
+      .reason-icon { width: 44px; height: 44px; }
+      .reason-icon svg { width: 23px; height: 23px; }
+      .fairness { grid-template-columns: 1fr; margin-bottom: 28px; padding: 24px; }
+      .fairness-stamp { width: 72px; }
+      .closing-inner { align-items: flex-start; }
+      .closing-mark { width: 55px; height: 55px; }
+      .closing-mark svg { width: 25px; }
       footer .wrap { flex-direction: column; }
     }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (max-width: 390px) {
+      body { font-size: 16px; }
+      .brand { font-size: .9rem; }
+      .topnav { gap: .7rem; font-size: .77rem; }
+      .hero { padding-inline: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="wrap topbar">
-    <a class="brand" href="index.html" aria-label="Leonida Field Notes home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 18 12 5l7 13M8 13h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <span>LEONIDA FIELD NOTES</span>
+    <a class="brand" href="#top" aria-label="The case for school uniforms, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="m6 17 5-10 2.5 5L16 8l3 9" stroke="#17294b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span>The case for uniforms</span>
     </a>
-    <nav class="topnav" aria-label="Main navigation">
-      <a href="#story">The story</a>
-      <a href="#launch">Release details</a>
+    <nav class="topnav" aria-label="Page navigation">
+      <a href="#reasons">The reasons</a>
+      <a href="#fair-for-everyone">Make it fair</a>
       <a href="about.html">About</a>
-      <a class="nav-contact" href="contact.html">Contact</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </header>
+
   <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="vice-scene" aria-hidden="true"><div class="vice-sun"></div><div class="sun-slice"></div><div class="coast"></div><div class="sea"></div><div class="sea-lines"></div><div class="palm one"></div><div class="palm two"></div><div class="scene-stamp">VICE CITY<br>LEONIDA</div></div>
+    <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="release-label">Grand Theft Auto VI · Out now</p>
-        <h1 id="hero-title">Vice City is waiting.</h1>
-        <p>The next chapter has arrived. Follow Jason and Lucia into Leonida, where a failed score pulls two partners into a conspiracy stretching across the state.</p>
-        <div class="hero-actions">
-          <a class="button" href="#launch">See launch details</a>
-          <a class="button secondary" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Visit Rockstar’s official page</a>
-        </div>
+        <p class="eyebrow">A simple case for school uniforms</p>
+        <h1 id="hero-title">Less outfit pressure. More room to learn.</h1>
+        <p>School is for trying new things, finding your people, and learning something every day. A shared uniform can make the start of that day a little easier.</p>
+        <a class="hero-link" href="#reasons">See why uniforms help</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-sun"></div>
+        <svg class="uniform-svg" viewBox="0 0 400 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M143 74c11-27 32-43 57-43s46 16 57 43" stroke="#17294b" stroke-width="10" stroke-linecap="round"/>
+          <path d="M200 31c-10 0-17-7-17-15 0-6 5-11 11-11h12c6 0 11 5 11 11 0 8-7 15-17 15Z" fill="#fff" stroke="#17294b" stroke-width="6"/>
+          <path d="m141 75-72 36-33 94 53 20 23-52v140c0 12 10 22 22 22h132c12 0 22-10 22-22V173l23 52 53-20-33-94-72-36c-7 32-28 51-58 51s-51-19-58-51Z" fill="#fff" stroke="#17294b" stroke-width="9" stroke-linejoin="round"/>
+          <path d="m142 77 38 32-29 30-29-49 20-13ZM258 77l-38 32 29 30 29-49-20-13Z" fill="#dfe8ff" stroke="#17294b" stroke-width="6" stroke-linejoin="round"/>
+          <path d="m184 108 16 20 16-20-16-12-16 12Z" fill="#2449c8" stroke="#17294b" stroke-width="5" stroke-linejoin="round"/>
+          <path d="m200 128-14 29 14 143 14-143-14-29Z" fill="#2449c8" stroke="#17294b" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M234 190h34v36h-34c-6 0-11-5-11-11v-14c0-6 5-11 11-11Z" fill="#dfe8ff" stroke="#17294b" stroke-width="5"/>
+          <path d="M239 201h19" stroke="#2449c8" stroke-width="4" stroke-linecap="round"/>
+          <path d="M177 228h-48" stroke="#dfe8ff" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="200" cy="181" r="4" fill="#ffd65a"/>
+          <circle cx="200" cy="206" r="4" fill="#ffd65a"/>
+          <circle cx="200" cy="231" r="4" fill="#ffd65a"/>
+        </svg>
+        <span class="art-note">Ready for the day</span>
       </div>
     </section>
-    <section class="release-strip" aria-label="GTA VI release facts">
-      <div class="strip-item"><span class="strip-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M7 3v4m10-4v4M3 10h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div class="strip-copy"><strong>November 19, 2026</strong><span>Official release date</span></div></div>
-      <div class="strip-item"><span class="strip-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 8h12a4 4 0 0 1 3.8 5l-1 3.5a2 2 0 0 1-3.2 1L15 15H9l-2.6 2.5a2 2 0 0 1-3.2-1L2.2 13A4 4 0 0 1 6 8Z" stroke="currentColor" stroke-width="2"/><path d="M7 10v4m-2-2h4m7-1h.01m3 2h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div class="strip-copy"><strong>PS5 · Xbox Series X|S</strong><span>Available console platforms</span></div></div>
-      <div class="strip-item"><span class="strip-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="strip-copy"><strong>Now available</strong><span>Welcome to Leonida</span></div></div>
+
+    <section class="intro" id="reasons" aria-labelledby="reasons-title">
+      <h2 id="reasons-title">A small change can make the school day feel simpler.</h2>
+      <p>Uniforms don't do the learning for us. They can clear away a few everyday distractions so students can focus on what matters.</p>
     </section>
-    <section class="content" id="story" aria-labelledby="story-title">
-      <div class="section-heading"><h2 id="story-title">A bad score. A long way home.</h2><p>Leonida looks like paradise from the highway. For Jason and Lucia, the trouble starts when a job goes wrong.</p></div>
-      <div class="story-layout">
-        <article class="story-card"><h3>Two partners against the whole state.</h3><p>Jason and Lucia find themselves caught in a criminal conspiracy across Leonida. Their best chance of making it through is to rely on each other.</p></article>
-        <aside class="story-aside"><div><h3>Sunshine has a shadow.</h3><p>From Vice City to the wider state, this is a new story set in a place built on bright coastlines, back roads, and dangerous alliances.</p></div><p class="character-note"><span>JASON + LUCIA</span><br>A partnership under pressure.</p></aside>
+
+    <section class="reasons" aria-label="Reasons school uniforms can help">
+      <aside class="reason-aside">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 4v8M24 36v8M4 24h8m24 0h8M9.9 9.9l5.7 5.7m16.8 16.8 5.7 5.7m0-28.2-5.7 5.7m-16.8 16.8-5.7 5.7" stroke="#17294b" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="24" r="10" fill="#fff" stroke="#17294b" stroke-width="3"/><path d="m20 24 3 3 6-7" stroke="#2449c8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>More energy for the school day.</h3>
+        <p>Keep the focus on ideas, friendships, and the things students do.</p>
+      </aside>
+      <ul class="reason-list">
+        <li>
+          <span class="reason-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>Make mornings easier</h3><p>One less outfit decision can mean a calmer start and less time wondering what to wear.</p></div>
+        </li>
+        <li>
+          <span class="reason-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 13 13 20l-9-9V4h7l9 9Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></svg></span>
+          <div><h3>Turn down clothing pressure</h3><p>When classmates share a basic look, brands and trends can matter less in the classroom.</p></div>
+        </li>
+        <li>
+          <span class="reason-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="2"/><path d="M3.5 20v-1a5.5 5.5 0 0 1 11 0v1m2-15a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 4.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>Show we're in it together</h3><p>A shared uniform is a visible reminder that everyone belongs to the same school community.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="fairness" id="fair-for-everyone" aria-labelledby="fairness-title">
+      <div>
+        <h2 id="fairness-title">Uniforms work best when everyone can wear them.</h2>
+        <p>Comfort matters. So does cost. Schools should offer practical, affordable options that work for every student.</p>
       </div>
+      <div class="fairness-stamp" aria-hidden="true">COMFORT<br>+ CHOICE</div>
     </section>
-    <section class="launch-section" id="launch" aria-labelledby="launch-title">
-      <div class="wrap launch-layout">
-        <div><h2 id="launch-title">The launch, at a glance.</h2><p class="section-lede">Grand Theft Auto VI is out now. Here are the release details confirmed on Rockstar’s official game page.</p><a class="official-link" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Check Rockstar for current updates <span aria-hidden="true">↗</span></a></div>
-        <dl class="launch-facts">
-          <div><dt>Release date</dt><dd><strong>November 19, 2026</strong><span>Thursday</span></dd></div>
-          <div><dt>Status</dt><dd><strong>Available now</strong><span>Out since November 19</span></dd></div>
-          <div><dt>Platforms</dt><dd><strong>PlayStation 5</strong><span>Also available on Xbox Series X|S</span></dd></div>
-          <div><dt>Setting</dt><dd><strong>Leonida</strong><span>Including Vice City</span></dd></div>
-        </dl>
-      </div>
-    </section>
-    <div class="fineprint"><p>Leonida Field Notes is an independent fan-made page and is not affiliated with Rockstar Games. Grand Theft Auto and related marks belong to their respective owners. Release information checked against <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">Rockstar Games’ official GTA VI page</a>.</p></div>
   </main>
-  <footer><div class="wrap"><p>Leonida Field Notes · An independent fan page</p><p><a href="about.html">About</a> · <a href="contact.html">Contact</a></p></div></footer>
+
+  <section class="closing" aria-label="Conclusion">
+    <div class="wrap closing-inner">
+      <h2>A shared starting point. A school day that's yours to make.</h2>
+      <span class="closing-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m7 17 6 6L26 9" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </div>
+  </section>
+  <footer>
+    <div class="wrap"><p>Why school uniforms make sense</p><p>Start together. Learn your own way. · <a href="contact.html">Contact</a></p></div>
+  </footer>
 </body>
 </html>
